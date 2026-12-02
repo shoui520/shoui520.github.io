@@ -6,6 +6,7 @@
 
 - [**※ - Tae Kim - The Writing System**](https://guidetojapanese.org/learn/complete/writings) - This page has an explanation of what the kana are and what they are used for. You may find this useful if you don't already know.
 - [DJT Kana](https://djtguide.neocities.org/kana/index.html) - A simple kana recognition game. You may want to enable all the hiragana, and katakana and the combinations in order to properly test your skills. It also features a "play sound" button, which I recommend you make use of. 
+- [Hiragana Drill](https://hiraganadrill.site/) - Learn to write kana as well as read them: animated stroke order, on-screen drawing, quizzes that repeat the ones you miss, and tracing sheets you can print for just the rows you need. No account needed.
 
 ### Kanji
 
