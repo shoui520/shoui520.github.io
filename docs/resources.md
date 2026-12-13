@@ -198,6 +198,7 @@ Note: visual novels on consoles do not have any NSFW content.
 - [JP-Subbers drama subtitles](http://jpsubbers.xyz/Japanese-Subtitles/%40Mains/)  
 - [BritVSJapan Repo](https://github.com/Matchoo95/JP-Subtitles) - From Netflix. 
 - [Japanese Movie Subtitles](https://github.com/eurusdagr/Japanese-Movies-Subtitles)  
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-transcript-generator) - paste a YouTube link to get the video's Japanese captions as a timestamped transcript, or download them as an SRT file to load into asbplayer.
 - **[Whisper AI subtitle generator hugging face space](https://huggingface.co/spaces/Nick088/Fast-Subtitle-Maker)   
 - **[Fully Automatic Retiming of Subtitles](https://youtu.be/x0h3ooBHrpk)**  
 ### Condensed Audio
