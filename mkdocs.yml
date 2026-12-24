@@ -10,26 +10,41 @@ nav:
     - 'Japanese Guide': 'guide.md'
     - '30 Day Japanese': 'routine.md'
     - 'The Shoui Method': 'shouimethod.md'
-    - 'speaking.md'
-    - 'animejp.md'
-    - 'kanji.md'
-    - 'readingtips.md'
-    - 'faq.md'
+    - 'Speaking Japanese': 'speaking.md'
+    - 'Anime Japanese': 'animejp.md'
+    - 'Learning Kanji': 'kanji.md'
+    - 'Reading Techniques and Strategies': 'readingtips.md'
+    - 'Japanese FAQ': 'faq.md'
     - 'Fixing your font': 'font.md'
     - 'How to use 5ch': '2ch.md'
-    - 'ime.md'
+    - 'Japanese typing': 'ime.md'
+    - 'Getting into Reading': 'reading.md'
+    - 'Monolingual Guide': 'monolingual.md'
   - 'Resources':
-    - 'Resources': 'resources.md' 
+    - 'Resources': 'resources.md'
+    - 'Dinuz VN recommendations': 'dinuzlist.md'
+    - 'Kanji Phonetics': 'kanjiphonetics.md'
   - 'Visual Novels':
     - 'Learning Japanese with VNs': 'vn.md'
     - 'Visual Novel Setup': 'vn-setup.md'
+    - 'Setup by platform':
+      - 'Android': 'vn-android.md'
+      - 'FreeBSD': 'vn-bsd.md'
+      - 'iOS': 'vn-ios.md'
+      - 'Linux': 'vn-linux.md'
+      - 'macOS': 'vn-mac.md'
+      - 'Windows': 'vn-win.md'
+      - 'Windows XP Virtual Machine': 'vn-winxp.md'
   - 'Yomitan':
     - 'Yomitan Setup Tutorial': 'yomichan.md'
     - 'Anki & Mining': 'mining.md'   
     - 'One-Click Anime Cards': 'autocards.md'
     - 'Mobile Reading Setup': 'mobile-reading.md'   
+    - 'Custom CSS': 'yomicss.md'
   - 'Other':
     - 'Donate': 'donate.md'
+    - 'Join the Discord': 'join.md'
+    - 'Discord Bot Privacy Policy': 'discord-bot-privacy.md'
 theme:
   palette:
 
@@ -51,8 +66,6 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
   features:
-    - navigation.instant
-    - navigation.instant.progress
     - navigation.sections
     - navigation.expand
     - search.suggest
@@ -88,6 +101,52 @@ extra_javascript:
   - javascripts/extra.js
   - javascripts/lang.js
 plugins:
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: fr
+          name: Français
+          build: true
+          site_description: "Le guide de TheMoeWay pour apprendre le japonais"
+          nav_translations:
+            Home: Accueil
+            Guides: Guides
+            Japanese Guide: Guide de japonais
+            30 Day Japanese: Japonais en 30 jours
+            The Shoui Method: La méthode Shoui
+            Speaking Japanese: Parler japonais
+            Anime Japanese: Le japonais dans les anime
+            Learning Kanji: Kanji
+            Reading Techniques and Strategies: Conseils de lecture
+            Japanese FAQ: FAQ
+            Fixing your font: Changer de police
+            How to use 5ch: Utiliser 5ch
+            Japanese typing: Saisie du japonais
+            Getting into Reading: Se lancer dans la lecture
+            Monolingual Guide: Guide monolingue
+            Resources: Ressources
+            Dinuz VN recommendations: Recommandations de VN de Dinuz
+            Kanji Phonetics: Phonétique des kanji
+            Visual Novels: Visual novels
+            Learning Japanese with VNs: Apprendre le japonais avec les visual novels
+            Visual Novel Setup: Configuration des visual novels
+            Setup by platform: Guides par plateforme
+            Windows XP Virtual Machine: Machine virtuelle Windows XP
+            Yomitan: Yomitan
+            Yomitan Setup Tutorial: Guide de configuration de Yomitan
+            Anki & Mining: Anki et extraction de vocabulaire
+            One-Click Anime Cards: Cartes anime en un clic
+            Mobile Reading Setup: Lecture sur mobile
+            Custom CSS: CSS personnalisée
+            Other: Autres
+            Donate: Faire un don
+            Join the Discord: Rejoindre Discord
+            Discord Bot Privacy Policy: Confidentialité du bot Discord
+      reconfigure_material: true
   - search:
       lang:
         - en

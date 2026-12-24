@@ -8,7 +8,7 @@ Due to the FAQ becoming ridiculously long, it can be hard to quickly find what y
 
 This FAQ aims to assist you with your self study. When it comes to learning Japanese, it is almost inevitable that you will often wonder about a lot of things. I’m not going to always be here to help you out, so I might as well dump all my knowledge here. I am sure your question will be answered in this FAQ. If not, I'm willing to answer any question you have if you sub to my Patreon.
 ### How do I learn Japanese?
-Through massive amounts of *input*, in other words **immersion.** See [the guide](/guide) for more info.
+Through massive amounts of *input*, in other words **immersion.** See [the guide](guide.md) for more info.
 ### Can you teach me Japanese?
 It is a common misconception that someone can just "teach" you the language and expect to make any meaningful progress, if at all. Learning a language requires personal study. You need to learn it yourself. Read my guide to get started.
 ### Where can I find a Japanese language tutor?
@@ -34,7 +34,7 @@ By reading. Just read, look up words. If you can read the words in their kanji i
 ### How much kanji are used in Japanese?
 The 常用 (Jouyou, kanji required to be taught in the Japanese school curriculum) kanji list has 2136 kanji. But don’t let this fool you. Approximately 3000 kanji are used in Japanese, outside of newspapers and JLPT/learner oriented material. Don’t worry too much about how much kanji are used in Japanese. I literally only think about how much kanji are used when I write guides and FAQs such as this one, it’s pretty irrelevant. You should just read.
 ### How do I look up words easier on webpages?
-Yomitan. You can find it on the Chrome Web Store or whatever Firefox uses. Load dictionaries into it and hover over text while holding the ++shift++ key. I went into more detail in [Yomitan Guide](/yomichan) , so check that out.
+Yomitan. You can find it on the Chrome Web Store or whatever Firefox uses. Load dictionaries into it and hover over text while holding the ++shift++ key. I went into more detail in [Yomitan Guide](yomichan.md) , so check that out.
 ### How do I look up words easier in manga?
 [Mokuro](https://www.mokuro.moe/)  
 ### How do I look up words?
@@ -46,11 +46,11 @@ You don’t need them but if kanji still look like scribbles to you after months
 ### I have extreme difficulty remembering a certain word/kanji (outside of SRS)
 Read more. Listen more. You don’t need to believe me if you don’t want to but you will eventually remember it with more immersion. I kept on forgetting 蝸牛[かたつむり] no matter how much times I looked it up, or so I thought. After about my 80th look-up I was able to remember it. So yeah. Or you could make an Anki card for it…
 ### I am trying to learn grammar but I keep on forgetting the grammar points and I don’t understand the grammar points.
-Try to rethink your approach to grammar. You need to immerse while following a grammar guide. Recommended grammar guides include Tae Kim and Cure Dolly. You can find these in [Resources](/resources). Listen more. Read more.
+Try to rethink your approach to grammar. You need to immerse while following a grammar guide. Recommended grammar guides include Tae Kim and Cure Dolly. You can find these in [Resources](resources.md). Listen more. Read more.
 ### Is remembering the kanji form of words usually written in kana useful? For example 蒟蒻 is the kanji form of コンニャク
 Yes.
 ### Best dictionary for first-time monolingual users?
-There is no single dictionary I can point to and say it's the best. Every dictionary has their weak points and strong points. Use every dictionary together. If you’re interested in my order of dictionaries in Yomichan, you can find that at [Monolingual Guide](/monolingual)
+There is no single dictionary I can point to and say it's the best. Every dictionary has their weak points and strong points. Use every dictionary together. If you’re interested in my order of dictionaries in Yomichan, you can find that at [Monolingual Guide](monolingual.md)
 ### I don’t understand this sentence even though I know all the words.
 Just forget about it for now. Listen more. Read more. It will come to you soon.
 ### When I’m listening I don’t understand but when I looked at the subtitles/transcript I actually knew the words, why is this?
@@ -63,7 +63,7 @@ Read more.
 By just listening to it? No.
 What you can do is look at the lyric sheet and look up the words.
 ### But they don’t speak like real life in anime though?
-[anime japanese](/animejp)
+[anime japanese](animejp.md)
 ### I am going to immerse with J-drama instead because they don’t talk real life in anime.
 Cool. 
 it depends on the j-drama though, if it is unrealistic fiction (e.g. Ikebukuro West Gate Park) then it will be as unnatural as anime, if it's realistic fiction (e.g. Nigeru wa Haji da ga Yaku ni Tatsu) then it will be pretty close to real life Japanese.
@@ -77,7 +77,7 @@ As much as you can. The more Japanese you do, the more gains you get.
 That’s ok. You don’t need to do it if you don’t want to.  
 ### When is hiragana, katakana and kanji used?
 Go learn with immersion. 
-Please note that the usages of these are not consistent. So I can’t really say for sure. Hiragana is used for words not written in kanji (such as こと which also has a kanji form 事), whatever sticks out at the end of a verb (e.g. 味わう, 掛ける. 怯む), things like “だろう, でしょう”, particles (such as を、の、は、に、が、で etc.), someone's name (like ゆみ, this can also be in kanji too because like I said it’s not consistent). Katakana is mainly used for foreign/imported words such as コミュニケーション (communication from English), レントゲン (Röntgen from German), オブラート (oblaat from Dutch). But katakana is used in 擬音語 (*giongo*, onomatopoeic word). There are a lot of these in Japanese. But not all giongo are written in katakana, things like あっさり are almost always in hiragana, things like ゴワゴワ are more likely to be in katakana. A change in nuance perhaps? Katakana can also be used for foreign names. Kanji is used when it is used. Yes. Kanji is used when it’s used. I recommend you just learn the usages through immersion. I have a picture in [the guide](/guide) about these writing systems too by the way.
+Please note that the usages of these are not consistent. So I can’t really say for sure. Hiragana is used for words not written in kanji (such as こと which also has a kanji form 事), whatever sticks out at the end of a verb (e.g. 味わう, 掛ける. 怯む), things like “だろう, でしょう”, particles (such as を、の、は、に、が、で etc.), someone's name (like ゆみ, this can also be in kanji too because like I said it’s not consistent). Katakana is mainly used for foreign/imported words such as コミュニケーション (communication from English), レントゲン (Röntgen from German), オブラート (oblaat from Dutch). But katakana is used in 擬音語 (*giongo*, onomatopoeic word). There are a lot of these in Japanese. But not all giongo are written in katakana, things like あっさり are almost always in hiragana, things like ゴワゴワ are more likely to be in katakana. A change in nuance perhaps? Katakana can also be used for foreign names. Kanji is used when it is used. Yes. Kanji is used when it’s used. I recommend you just learn the usages through immersion. I have a picture in [the guide](guide.md) about these writing systems too by the way.
 ### How many words do I need to know to understand EVERYTHING?
 Around 30k. You may think, but uh with 2k I can understand 80%? Yeah but it gets very steep after that. 10k is around 98%, 20k is around 99% and 30k is like 99.9% because I can’t guarantee that you can understand 100% with 30k. But it is definitely a good number to aim for. I don't understand everything in English so is it really worth the endeavour? That is your decision.
 ### HUH? NO FURIGANA? THAT’S IMPOSSIBLE TO READ THEN!!!
@@ -165,7 +165,7 @@ But, I can admit that reading for long hours is harder than listening for long h
 ### Should I study other languages along with Japanese?
 If you don’t want to get remotely good at any of the languages, then ok. But if you want to get good at Japanese, then don’t study any other languages while studying Japanese.
 ### I am learning Japanese with (n) textbook, is it bad?
-Yes. Please follow the [Japanese Guide](/guide).
+Yes. Please follow the [Japanese Guide](guide.md).
 ### Is X textbook better than Y textbook?
 Both aren't going to make you good at Japanese.  
 ### Pitch Accent?
@@ -173,10 +173,10 @@ Both aren't going to make you good at Japanese.
 ### I don’t want to believe anything you’re saying and I would rather stick with what I’m doing if that’s okay with you?
 Okay
 ### Where to find anime for learning Japanese?
-Check out nyaa.si, anime-raws list, Crunchyroll and animelon in [Resources](/resources)
+Check out nyaa.si, anime-raws list, Crunchyroll and animelon in [Resources](resources.md)
 If you have money check out Netflix. Crunchyroll is free but with ads. You can turn off subs on desktop but not on mobile. I’ve heard VRV works but it’s blocked in my region \;(
 ### Where to find j-drama for learning Japanese?
-Check out nyaa.si, rakuten viki, the j-drama google drive folder in the [Resources](/resources). Chinese streaming sites seem to also have a lot of Chinese sub j-dramas, so you can use them if you can’t speak/read Chinese.
+Check out nyaa.si, rakuten viki, the j-drama google drive folder in the [Resources](resources.md). Chinese streaming sites seem to also have a lot of Chinese sub j-dramas, so you can use them if you can’t speak/read Chinese.
 If you have money check out Netflix and Hulu JP. If you’re lucky enough to be on AvistaZ private tracker then you have access to just about any J-drama you like. ~~If you ask me (shoui) nicely I can find something on AvistaZ for you.~~ I can't. My ratio on AvistaZ is really bad and I have no buffer and I don't want to download stuff I'm not going to watch :slight_smile: Maybe you can ask in the TheMoeWay Discord.
 ### Where to find manga for learning Japanese?
 Check out nyaa.si and itazuraneko in 
@@ -185,10 +185,10 @@ If you have money you can buy digital manga from Amazon JP.
 Itazuraneko. 
 If you have money you can buy digital light novels from Amazon JP.
 ### Where to find visual novels for learning Japanese?
-(listed in [Resources](/resources)), ryuublogger, (sukebei)nyaa.si.
+(listed in [Resources](resources.md)), ryuublogger, (sukebei)nyaa.si.
 If you have money you can buy visual novels from Steam. If you are lucky enough to be on AnimeBytes private tracker then you have access to just about any visual novel you like. If you ask me (shoui) nicely I can find something on AnimeBytes for you. No seriously, I will. Just make sure it isn't already on the free resources available to you.
 ### How to text-hook visual novels?
-[vn guide](/vn)
+[vn guide](vn.md)
 ### How do I switch from traditional methods to your method?
 Let go!  
 ### How to deal with words with multiple meanings?
@@ -223,7 +223,7 @@ No you don't need to. Absolutely fine if you just read it in your head.
 ### Thoughts on passive immersion?
 It depends. If you can’t understand like 90% of your immersion yet then it won't get you gains. If you understand over 90% then you can make gains when you listen in on it every now and then, but much less efficient than active immersion overall.  
 ### Thoughts on Duolingo, Busuu, LingoDeer, Memrise, Drops and other similar apps
-Don’t even bother. Follow my guide for some real Japanese gains [Link](/guide)
+Don’t even bother. Follow my guide for some real Japanese gains [Link](guide.md)
 ### These two words have the same meaning!!
 They have the same English meaning. English is not the best language to express Japanese. Japanese is the best language to express Japanese. You need to use a J-J dictionary such as the 大辞林 to find out the difference. If you’re not good enough to read a J-J definition yet then don’t worry about it because you can also find out the difference through immersion.
 ### Grading monolingual cards

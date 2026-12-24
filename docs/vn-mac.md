@@ -12,7 +12,7 @@ Here is a checklist of things you should do to run visual novels on your Mac:
 
 - Install Parallels Desktop on your Mac. A tested working version is available [here](https://mega.nz/file/beABBBQB#jOjUrYHZbJY2umbvqYA3MRHFKeUNh5QhL3vgP5wwPcw). Download the .dmg, *don't open it yet*, open the Terminal, type: "sudo xattr -r -d com.apple.quarantine " (note the extra space at the end), drag the dmg on top of the Terminal, press Enter. Enter your password and press enter again. Now you can open the dmg and run the installer normally.
 - Install Windows 11 for Arm in Parallels. The automatic installer in Parallels works fine for this.
-- Set the Windows locale to Japanese. (see the [Windows guide](/vn-win) for instructions.)  
+- Set the Windows locale to Japanese. (see the [Windows guide](vn-win.md) for instructions.)  
 - Check the Parallels network settings (Preferences -> Network) and make sure they look like this:
 ![Parallels network settings](img/parallels_network.png)
 - Check the VM network settings (cogwheel next to the VM name -> Hardware -> Network) and make sure they look like this:
@@ -20,9 +20,9 @@ Here is a checklist of things you should do to run visual novels on your Mac:
 - In Windows settings, go to Ethernet. Make sure the profile type is set to "Private network" (this makes Windows Firewall less annoying). Also make sure the IP/IPV4/DNS settings look like this
 ![VM network settings](img/windows_network.png)
 - Disable Windows Defender in Windows to avoid issues with text hookers (it *will* remove text hookers automatically, without warning). As an alternative you can add an exclusion for a specific folder, and then carefully extract the zip files to that folder.
-- Set up the files to play your visual novel. (see the [Windows guide](/vn-win) for instructions.)  
+- Set up the files to play your visual novel. (see the [Windows guide](vn-win.md) for instructions.)  
 - Enable Coherence Mode in Parallels for a seamless experience.
-- You are now ready to play visual novels on your Mac! Follow the [learning Japanese with VNs guide](/vn) for info on how to look up words.  
+- You are now ready to play visual novels on your Mac! Follow the [learning Japanese with VNs guide](vn.md) for info on how to look up words.  
 
 ![Visual novel running on Mac with Parallels](img/vnmac2.jpg)
 

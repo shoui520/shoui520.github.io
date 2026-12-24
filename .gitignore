@@ -4,3 +4,5 @@ multilingual_docs
 .direnv/
 # `nix build` output folder
 result
+.venv/
+.vscode/

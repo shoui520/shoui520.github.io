@@ -37,7 +37,7 @@ Even if this write-up is dismissed as too opinionated, too eccentric, or eventua
 
 If this can help even one person break out of stagnation, it would mean the world to me.  
 
-P.S., this is not a general guide for the average person interested in self-study, that would be [Japanese Guide](/guide). This is a highly opinionated piece on how to learn Japanese.  
+P.S., this is not a general guide for the average person interested in self-study, that would be [Japanese Guide](guide.md). This is a highly opinionated piece on how to learn Japanese.  
 ## Core principles
 
 - Do not use Japanese subtitles.   
@@ -88,7 +88,7 @@ It was only when I discovered AJATT through Matt vs. Japan and was introduced to
 The idea of "if you want to get good at watching anime without subtitles, then start watching without subtitles now!" was exactly right.  
 After taking his advice and trying it out for myself, I was convinced. Because the words I learned now finally had application. And because, after a while, I could finally understand raw Japanese, no crutches, no Japanese subs, no translation, no cope. And that was huge.  
 
-That's why I pass these ideas down in the [Japanese Guide](/guide):
+That's why I pass these ideas down in the [Japanese Guide](guide.md):
 
 - learn vocab
 - learn grammar
@@ -121,7 +121,7 @@ If you haven't already, you should **learn core vocab with Kaishi every day** an
 
 I will note though, I didn't do Kaishi, and I didn't do Core2k either. My first Anki deck was actually a mining deck, which I hated, and I was just learning common words anyway. I consider doing Kaishi as the better alternative for learning core vocabulary.  
 
-Personally, I first learned Japanese grammar with that Japanese Ammo playlist I have linked in [Resources](/resources), but I think her explanations aren't that good and if I could, I would go back and learn from the grammar guides that are recommended these days. Namely: Yokubi, Cure Dolly, IMABI.  
+Personally, I first learned Japanese grammar with that Japanese Ammo playlist I have linked in [Resources](resources.md), but I think her explanations aren't that good and if I could, I would go back and learn from the grammar guides that are recommended these days. Namely: Yokubi, Cure Dolly, IMABI.  
 
 [Yokubi](https://yoku.bi) is what I recommend for beginners these days, it's a written guide aimed at teaching the core concepts of Japanese grammar, the rest should be supplemented with immersion.   
 
@@ -330,7 +330,7 @@ Weird limbo phase I had between these two stages... I find it difficult to separ
 My immersion was still mainly listening, watching anime, j-drama, YouTube and listening to 声優ラジオ everyday, but truth be told, I was coping hard over reading. I still considered reading secondary to listening, (and to be honest, I still do in my philosophy), but I really wanted to reach my goal of being able to read LNs in Japanese. I just found it too difficult to read a book in Japanese.   
 You know, it was still really difficult to enjoy reading a book in Japanese, even after all that effort, because it was too difficult to understand *what* was actually going on, and that felt so excruciating and demotivating.  
 So I coped, and stuck with listening. I finished about 8 books in total around this time, but I still sucked at reading. That's when I was introduced to visual novels, and started shilling them because they were far more engaging than books.   
-That's what prompted me to make the [VN Guide](/vn) and say "VNs supercharged my reading". Because they did, before I read through a VN, I was coping *hard*. After that my reading noticeably improved and I felt more confident to read more, and I came back to books with my newfound skill and confidence.   
+That's what prompted me to make the [VN Guide](vn.md) and say "VNs supercharged my reading". Because they did, before I read through a VN, I was coping *hard*. After that my reading noticeably improved and I felt more confident to read more, and I came back to books with my newfound skill and confidence.   
 I keep saying "I was coping" because even though I avoided reading, I firmly believed that I was **stagnating** hard by continuing to do my listening-focused approach. I *knew* I needed to read more to improve.  
 
 I found VN's easier to read in large amounts mainly because instead of a wall of text, all it took was a mouse click to feel like I am progressing, it's weird how that's all it takes for me to want to read more.  
@@ -341,7 +341,7 @@ If you feel like you are hard-coping right now about reading, here's what you sh
 - Set yourself a goal to read a minimum of `20,000文字` per day.*  
 - Read that VN everyday. 
 
-Do this with the setup in the [VN Guide](/vn).  
+Do this with the setup in the [VN Guide](vn.md).  
 
 *It should be noted that this moji count depends on your current reading ability. For me at the time, this was a reasonable goal. But if you find that waaaay to challenging, consider doing something like `10,000文字` per day, or `5,000文字` per day.  
 
@@ -361,7 +361,7 @@ To do this, I knew I had to significantly improve in these areas:
 - total immersion quantity
 
 This was the stage where I made myself read 12 volumes of 俺の妹がこんなに可愛いわけがない。 in a row, after watching the anime.  
-This was also when I realized just how OP the "watch anime adaptation, then read the light novel" method really was! I talked about this in [Reading Tips](/readingtips).  
+This was also when I realized just how OP the "watch anime adaptation, then read the light novel" method really was! I talked about this in [Reading Tips](readingtips.md).  
 
 This was also when I started pushing the philosophy: (in reading) "Aim for 99%+ comprehension, aim to understand everything".  
 
@@ -765,7 +765,7 @@ If your Google keeps defaulting to Chinese results, it's because your Google is 
 
 - setting your Google language to Japanese
 - appending とは to all kanji-only searches
-- Using this Google JP Only tampermonkey script I made. [Link](/google_jp_only.js)
+- Using this Google JP Only tampermonkey script I made. [Link](google_jp_only.js)
 
 ### FREQUENCY SORTING (EASY!)  
 
@@ -891,7 +891,7 @@ My monolingual setup has evolved over the years. I can tell you what I did in th
 #### Backstory 
 Originally, I just had old versions of the 新明解国語辞典 and 明鏡国語辞典 installed alongside JMdict and 研究社　新和英大辞典　第５版, and would refer to them every now and then. I imported them as soon as I heard of their existence for Yomichan, though I wasn't serious about monolingual back then.
 
-When I became serious about monolingual, I wrote the (long since outdated) [Monolingual Guide](/monolingual). That's when I settled on this dictionary order:
+When I became serious about monolingual, I wrote the (long since outdated) [Monolingual Guide](monolingual.md). That's when I settled on this dictionary order:
 
 - 明鏡国語辞典
 - ハイブリッド新辞林
@@ -1229,7 +1229,7 @@ You should be done. Your ッツ should now look exactly like my ッツ. If it do
 <h3> What about mobile? </h3>
 
 On Android, I just use mainly default ッツ settings but switch the font to KZ UDMincho (preloaded in ッツ).  
-The rest of my Android setup is just [Mobile Reading Setup](/mobile-reading)
+The rest of my Android setup is just [Mobile Reading Setup](mobile-reading.md)
 
 ### Visual novels
 

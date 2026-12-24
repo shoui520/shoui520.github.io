@@ -75,7 +75,7 @@ The default view is not very good, but you should click **表示スタイル切�
 
 You may notice a lot of people posting Imgur links. This is because 5ch is a **text** bulletin board that does not support uploading images. The only way to share images is to use external image hosts. 
 
-There are browser extensions that aim to improve the 5ch experience that feature embedding images and tweets. The one I use personally is [5chutil](#improve-the-web-browser-2ch-experience-5chutil).  
+There are browser extensions that aim to improve the 5ch experience that feature embedding images and tweets. The one I use personally is [5chutil](#improve-the-web-browser-5ch-experience-5chutil).  
 
 Update December 2023: Imgur has started to remove images containing 18+ content and images from unregistered users, so some 5ch users have moved to xxup.org and catbox.moe for image hosting.  
 

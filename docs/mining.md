@@ -2,7 +2,7 @@
 
 Here's how to set up a "mining deck": where you add words from your immersion to your Anki so you can remember them.  
 
-You can do this after you [set up Yomitan](/yomichan).   
+You can do this after you [set up Yomitan](yomichan.md).   
 
 
 It's surprisingly easy and simple, here's how to do it.  
@@ -82,7 +82,7 @@ You are now ready to learn with Kaishi, or any other deck.
 
 PREREQUISITES:
 
-- Yomitan. Setup guide [here](/yomichan)  
+- Yomitan. Setup guide [here](yomichan.md)  
 - AnkiConnect addon installed in Anki.  
 
 Then:
@@ -156,4 +156,4 @@ When a card is added, it will have a book icon. If you click this book icon, it 
 
 "Frequency sorting" is where you sort your mined words by how common they are, so you see the most common (and so, the most important) words first. 
 
-You can learn how to set this up by following the instructions [here](/shouimethod/#frequency-sorting-easy)  
+You can learn how to set this up by following the instructions [here](shouimethod.md#frequency-sorting-easy)  

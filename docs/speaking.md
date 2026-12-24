@@ -27,7 +27,7 @@ Using Japanese regularly, regardless of who you are using it to talk to is essen
 
 ### Other Links
 [AntiMoon Article](http://www.antimoon.com/other/myths-speaking.htm)  
-[Main Guide](/guide)  
+[Main Guide](guide.md)  
 
 Have fun immersing!
 

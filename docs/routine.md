@@ -4,7 +4,7 @@
     This is a pre-decided routine to help beginners learn Japanese with immersion. Only recommended for those that are starting out but have decision paralysis.  
     
 A **routine** to help people learn Japanese from scratch with the immersion method. This is aimed at **ABSOLUTE BEGINNERS THAT DONT KNOW HOW TO LEARN JAPANESE AT ALL**.   
-Returning learners/people interested in the immersion method should check out [Japanese Guide](/guide)
+Returning learners/people interested in the immersion method should check out [Japanese Guide](guide.md)
 
 This routine is separated by day. Each day has tasks that you need to do.  
 
@@ -26,8 +26,8 @@ What I expect from you:
 
 This routine was made in response to decision paralysis some people may experience when learning Japanese. This is by no means definitive and you are free to change any parts of any day to meet your needs.  
 
-**This is NOT the "TMW Guide", that can be found here: [Japanese Guide](/guide)**  
-**This is NOT the "TMW Guide", that can be found here: [Japanese Guide](/guide)**
+**This is NOT the "TMW Guide", that can be found here: [Japanese Guide](guide.md)**  
+**This is NOT the "TMW Guide", that can be found here: [Japanese Guide](guide.md)**
 
 ![alt text](img/usagispoon.png)  
 UsagiSpoon is not a guide, not a course, not a challenge and not a regiment!!  
@@ -48,7 +48,7 @@ It is quite a hefty amount of text. It could take some time.
 By the way you aren't memorizing the kana with that link. I will explain how you will do that below.  
 
 
-When you are done reading that, copy out [the chart from the main guide](/img/hiragana_katakana_LARGE.png).    
+When you are done reading that, copy out [the chart from the main guide](img/hiragana_katakana_LARGE.png).    
 
 It is important you learn how to write kana as this can also make it easier to differentiate them too. Don't worry if your handwriting is not pretty.  
 
@@ -549,7 +549,7 @@ It is kind of tricky to set it up, but let's go through it.
 
 First, you will need Yomichan.
 
-Click on this [link](/yomichan) to read my guide on it.  
+Click on this [link](yomichan.md) to read my guide on it.  
 
 After you have set up Yomichan, follow the rest of these steps. 
 
@@ -573,7 +573,7 @@ Let's just use... Love Live (2013) as an example.
 
 The site [Kitsunekko](https://kitsunekko.net/dirlist.php?dir=subtitles%2Fjapanese%2F) has the biggest collection of Japanese subtitles for anime.   
 
-**(NOTE: The site has a tendency of going down randomly. You can view a backup [here](/kitsubackup.html#/ja))**    
+**(NOTE: The site has a tendency of going down randomly. You can view a backup [here](https://learnjapanese.moe/kitsubackup.html#/ja))**    
 
 I scrolled down to "Love Live!", and downloaded the "Love Live! (01-13) (Webrip).zip" file.  
 
@@ -915,7 +915,7 @@ Daily routine:
 2. Grammar  
 3. Immersion  
 
-You may want to look into [Condensed Audio](/resources#condensed-audio), this is a way to maximize the efficiency of passive listening.  
+You may want to look into [Condensed Audio](resources.md#condensed-audio), this is a way to maximize the efficiency of passive listening.  
 
 Passive listening is when you listen to Japanese audio when you are doing other things.  
 
@@ -1162,7 +1162,7 @@ Nevertheless, I highly recommend you do them.
 - Finish the entirety of Yotsubato volume 1
 - Finish the Kaishi 1.5k deck   
 - Finish the RRTK450 deck  
-- Do the [Kanji Phonetics](/kanjiphonetics) deck.  
+- Do the [Kanji Phonetics](kanjiphonetics.md) deck.  
 - Finish Cure Dolly's grammar guide  
 - Study all the Japanese grammar from the Dictionary of Japanese Grammar. There is an Anki deck for that [here](https://ankiweb.net/shared/info/1013111837). There are 629 grammar points ranging from beginner to advanced.     
 - Start studying Japanese pronunciation and pitch accent with [this guide](https://docs.google.com/document/d/1ReBf08JFK4n0PXdOxThAfWuiK9UWVZEWWzeKSECWTQo)
