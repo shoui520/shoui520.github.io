@@ -1,11 +1,11 @@
 function getProjectBase() {
-    const script = document.querySelector('script[src$="javascripts/lang-v2.js"]');
+    const script = document.querySelector('script[src$="javascripts/lang-v3.js"]');
     if (!script) {
         return '';
     }
 
     const scriptUrl = new URL(script.src);
-    return scriptUrl.pathname.replace(/\/javascripts\/lang\.js$/, '');
+    return scriptUrl.pathname.replace(/\/javascripts\/lang-v3\.js$/, '');
 }
 
 function setProjectUrl(element, attribute, base) {
