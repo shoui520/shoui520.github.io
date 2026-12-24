@@ -35,6 +35,7 @@
 
       pythonEnv = pkgs.python3.withPackages (ps: [
         ps.mkdocs-material
+        ps.mkdocs-static-i18n
         mkdocs-open-in-new-tab
       ]);
     in {

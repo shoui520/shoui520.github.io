@@ -86,7 +86,7 @@ Yomitan supports the use of frequency dictionaries that tell you how common a wo
 Using the default audio source (JapanesePod101) in Yomitan is not recommended, as JapanesePod101 sometimes pronounces words with the wrong pitch and has too many missing words.  
 
 
-[Follow this guide to get local audio.](/shouimethod#local-audio-easy){ .md-button }
+[Follow this guide to get local audio.](shouimethod.md#local-audio-easy){ .md-button }
 {: style="text-align: center" }
 
 
@@ -112,11 +112,11 @@ Firefox:
 
 ![Yomitan on Android](img/yomichan_android_updated.jpg)
 
-See [mobile readers](/mobile-reading).  
+See [mobile readers](mobile-reading.md).  
 
 ## Anki Setup
 
-See [Mining Guide](/mining)
+See [Mining Guide](mining.md)
 
 
 

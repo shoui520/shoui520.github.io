@@ -9,14 +9,14 @@
 
 ### Kanji
 
-**Important Note:** [Reading a lot](/readingtips) is the best way to learn kanji. This means you should learn kanji through learning to read words. We have linked Kaishi 1.5k as a deck to "learn kanji" this way. However, you can seek alternatives below if you keep forgetting how to read words you come across, or if you want to learn how to write.  
+**Important Note:** [Reading a lot](readingtips.md) is the best way to learn kanji. This means you should learn kanji through learning to read words. We have linked Kaishi 1.5k as a deck to "learn kanji" this way. However, you can seek alternatives below if you keep forgetting how to read words you come across, or if you want to learn how to write.  
 
 - [Kaishi 1.5k](https://ankiweb.net/shared/info/1196762551) - The basic vocabulary deck the guide suggests to learn Japanese. You can also find it [here](https://github.com/donkuri/Kaishi/releases) (click on the `.apkg` file).
 - **[※ - The "Kanken Deck"](https://mega.nz/file/VVdkUZbI#lGvxw2hDkw7JCEWa90cViY7cpYatf1SPUrE0Aw0OdDQ) - The best way to learn how to write when you can already read.**
 - **[※ - The "Kanken Deck With Stroke Animations"](https://drive.google.com/file/d/1o5Vc237S44FxACkhAd_3_bzOtxMusd2T/view) - The best way to learn how to write when you can already read. with stroke animations**
 - [Kanken resource page](https://rentry.org/kankenbros/#random-links)  
 - [Chronopolize's Kanji Components](https://ankiweb.net/shared/info/390273931) - An Anki deck to help you differentiate similar kanji by teaching components.  
-- [Usagi Chan Kanji Phonetics](/kanjiphonetics) - An Anki deck to help you learn the readings of kanji components that carry a consistent on-yomi.  
+- [Usagi Chan Kanji Phonetics](kanjiphonetics.md) - An Anki deck to help you learn the readings of kanji components that carry a consistent on-yomi.  
 - [Remembering The Kanji (RTK)](https://drive.google.com/drive/folders/1EXJ843AJsgJrRcSSJPw7pFfgS4xX3AWn)  
 - [(Uses RTK) Learn the Kanji](https://www.learnkanji.guide/) - Guide on how to use RTK.  
 - [Recognition Remembering The Kanji with less than 450 cards (RRTK)](https://mega.nz/file/2SJiWC4b#hL98qtC_hiLlQDg0LqVJoqD2-5ywT2Nwd4kjROY_KwQ) - Shortened version of RTK.   

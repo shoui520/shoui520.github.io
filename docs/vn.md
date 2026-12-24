@@ -13,7 +13,7 @@ For the people that probably don't enjoy reading, and even find manga boring, VN
 
 ### Playing visual novels to learn Japanese
 
-This guide will go over how to play visual novels in Japanese and learn Japanese from them, this guide assumes you already have a Japanese visual novel set up and working, if not, check out [Cross Platform VN Setup](/vn-setup).
+This guide will go over how to play visual novels in Japanese and learn Japanese from them, this guide assumes you already have a Japanese visual novel set up and working, if not, check out [Cross Platform VN Setup](vn-setup.md).
 
 ??? question "Clipboard Inserter"
 	Google Chrome has removed support for Manifest V2 extensions. This means extensions such as Clipboard Inserter and uBlock Origin no longer work.  
@@ -24,7 +24,7 @@ Requirements:
 
 [(DOWNLOAD) Textractor](https://github.com/Chenx221/Textractor/releases/download/dev/Textractor_260320.zip)  
 [(DOWNLOAD) Textractor Websocket Extension](https://github.com/kuroahna/textractor_websocket/releases/tag/0.2.0)   
-[(GUIDE) Yomitan](/yomichan)  
+[(GUIDE) Yomitan](yomichan.md)  
 [(WEBPAGE) Texthooker UI](https://renji-xd.github.io/texthooker-ui/)    
 
 **Step 1: Launch Textractor**  
@@ -84,7 +84,7 @@ Have a look at visual novel lists below
 
 [jamal's list](https://anacreondjt.gitlab.io/vn-chart/)  
 [This infamous list](https://docs.google.com/document/u/1/d/1KnyyDt7jimEz-dgeMSKymRaT2r3QKBPm9AzqZ6oUWAs/pub)  
-[Dinuz's list](/dinuzlist)  
+[Dinuz's list](dinuzlist.md)  
 [Chronopolize's list](https://docs.google.com/spreadsheets/d/18vCgQHhBNBeRJdcTcyUi2Atq-nAapQW--33qrwl5Yfw)  
 [The best visual novels ever made (according to VNDB rankings)](https://vndb.org/v?f=022gja3gja&s=34w)  
 

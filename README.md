@@ -23,7 +23,16 @@ sudo apt install git python3 python3-venv
 git clone https://github.com/shoui520/shoui520.github.io.git && cd shoui520.github.io/
 python3 -m venv venv
 source venv/bin/activate
-pip3 install mkdocs-material mkdocs-open-in-new-tab click<8.3
+python -m pip install -r requirements.txt
 mkdocs serve
 ```
 
+**Mac:**
+
+```sh
+git clone https://github.com/shoui520/shoui520.github.io.git && cd shoui520.github.io/
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+mkdocs serve
+```

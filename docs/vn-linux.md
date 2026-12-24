@@ -65,14 +65,14 @@ Pick your poison:
 
 	<h2> <b>TIP</b>: If you experience <b>ANY</b> issues related to accessing/running/using/mounting files on the shared folder, then <u><b>COPY/MOVE</b></u> them to a <u>folder inside Windows</u> and try again.</h2>
 
-	The instructions for installing VNs on Windows are detailed in my [Visual novels on Windows](/vn-win) guide. You can now follow that to get your VNs installed.
+	The instructions for installing VNs on Windows are detailed in my [Visual novels on Windows](vn-win.md) guide. You can now follow that to get your VNs installed.
 
 	For Textractor, you will need to port forward port `6677` to use the websocket from Linux. Power off the machine and run this (replace YOUR_VM_NAME with your VM name):
 	```bash
 	VBoxManage modifyvm "YOUR_VM_NAME" --natpf1 "vnport,tcp,,6677,,6677"
 	```
 
-	Now you can follow the [Learning Japanese with VNs](/vn) guide.  
+	Now you can follow the [Learning Japanese with VNs](vn.md) guide.  
 
 	### 3. Windowed Mode
 
@@ -406,7 +406,7 @@ Pick your poison:
 
 	With this setup, the VN and Textractor should launch together.  
 
-	Proceed to [Learning Japanese with VNs](/vn) for more information on how to use Textractor.  
+	Proceed to [Learning Japanese with VNs](vn.md) for more information on how to use Textractor.  
 
 	## AlphaROMdiE  
 

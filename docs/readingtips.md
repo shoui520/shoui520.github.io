@@ -11,7 +11,7 @@ This article aims to give you tips and talk about worries that you may have when
 
 ### I am JUST starting out, what should I do?  
 
-Just starting out = don't know Japanese? See [Japanese Guide](/guide).   
+Just starting out = don't know Japanese? See [Japanese Guide](guide.md).   
 
 Or maybe just starting out = "I have been learning Japanese for a while with [x] method, and I want to start reading for real! What should I do?"  
 
@@ -25,11 +25,11 @@ Visual novels also help you make sense out of hard to understand texts due to im
 
 They are easier to approach than novels, difficulty-wise, and therefore they are perfect for easing yourself into reading.  
 
-See [my visual novel guide](/vn) to learn how to learn Japanese with visual novels.  
+See [my visual novel guide](vn.md) to learn how to learn Japanese with visual novels.  
 
 ### Yomitan + Textractor + Texthooker page  
 
-Everything you need to know is in [The VN guide](/vn)  
+Everything you need to know is in [The VN guide](vn.md)  
 
 ### Read a book of something you've seen.  
 
@@ -50,8 +50,8 @@ Anyway, this is obviously a God tier reading strategy because, by watching the a
 
 ### Yomitan, EPUBs + ッツ Reader  
 
-- Set up Yomitan [here](/yomichan)  
-- EPUBs- [many ways](/resources) you can get them. Anna's Archive, [PeepoHappyBooks](https://nyaa.si/view/1350523) etc.  
+- Set up Yomitan [here](yomichan.md)  
+- EPUBs- [many ways](resources.md) you can get them. Anna's Archive, [PeepoHappyBooks](https://nyaa.si/view/1350523) etc.  
 - [ッツ Reader](https://reader.ttsu.app/manage)  
 
 ### Manga

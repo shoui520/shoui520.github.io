@@ -4,7 +4,7 @@
 
 Visual novels are sold either on optical disc or as digital download. You can buy visual novels on DLsite, DMM or even Steam in some cases. Please note that you need a DVD compatible optical drive if you buy your visual novels on optical disc.    
 If your computer does not have a DVD drive, you will need an another computer that has one to create a rip of the DVD disc to a disc image file or use an external USB DVD drive.  
-Alternatively, you may not buy the VNs, and download them using the links found in [Resources](/resources). Please note that **this is piracy** and if you enjoy the VN, consider supporting the creators and buy it.  
+Alternatively, you may not buy the VNs, and download them using the links found in [Resources](resources.md). Please note that **this is piracy** and if you enjoy the VN, consider supporting the creators and buy it.  
 
 On mobile however, VNs will be distributed as digital download through its respective app store.  
 
@@ -17,23 +17,23 @@ Once you have acquired a visual novel, please select your platform below.
 
 <h2>Desktop</h2>  
 
-[:fontawesome-brands-windows: Windows](/vn-win/){: .md-button .windows}
+[:fontawesome-brands-windows: Windows](vn-win.md){: .md-button .windows}
 
-[:fontawesome-brands-apple: macOS](/vn-mac/){: .md-button .mac}	
+[:fontawesome-brands-apple: macOS](vn-mac.md){: .md-button .mac}	
 
-[:fontawesome-brands-linux: Linux](/vn-linux/){: .md-button .linux}  
+[:fontawesome-brands-linux: Linux](vn-linux.md){: .md-button .linux}  
 
-[:fontawesome-brands-freebsd: FreeBSD](/vn-bsd/){: .md-button .freebsd}
+[:fontawesome-brands-freebsd: FreeBSD](vn-bsd.md){: .md-button .freebsd}
 
 <h2>Mobile</h2>  
 
-[:fontawesome-brands-android: Android](/vn-android/){: .md-button } 	
+[:fontawesome-brands-android: Android](vn-android.md){: .md-button } 	
 
-[:material-apple-ios: iOS](/vn-ios/){: .md-button }  
+[:material-apple-ios: iOS](vn-ios.md){: .md-button }  
 
 <h2>Legacy</h2>  
 
-[:material-microsoft-windows-classic: Windows XP VM](/vn-winxp/){: .md-button } 
+[:material-microsoft-windows-classic: Windows XP VM](vn-winxp.md){: .md-button } 
 
 
  
