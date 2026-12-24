@@ -1,5 +1,5 @@
 function getProjectBase() {
-    const script = document.querySelector('script[src*="/javascripts/lang.js"]');
+    const script = document.querySelector('script[src$="javascripts/lang.js"]');
     if (!script) {
         return '';
     }
