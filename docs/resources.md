@@ -255,6 +255,7 @@ Note: visual novels on consoles do not have any NSFW content.
 - [Manga-OCR](https://github.com/kha-white/manga-ocr) - new program that makes looking words up in manga easier
 - [OCR Reader](https://github.com/kotcrab/ocr-reader) - new program made to make reading physical novel scans easier.  
 - [Poricom Manga OCR](https://github.com/kha-white/manga-ocr) - GUI for manga-ocr
+- [MojiLayer](https://mojilayer.com/japanese-vertical-ocr) - browser-based vertical Japanese OCR with editable furigana and Anki CSV export for individual images (3 free OCR pages + free demos; one-time packs)
 --- 
 ## Dictionaries
 ### Yomitan
