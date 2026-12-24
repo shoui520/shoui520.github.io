@@ -99,7 +99,7 @@ extra_css:
   - stylesheets/extra.css
 extra_javascript:
   - javascripts/extra.js
-  - javascripts/lang-v3.js
+  - javascripts/language.js
 plugins:
   - i18n:
       docs_structure: suffix
