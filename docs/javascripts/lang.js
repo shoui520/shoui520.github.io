@@ -1,3 +1,58 @@
+function getProjectBase() {
+    const script = document.querySelector('script[src*="/javascripts/lang.js"]');
+    if (!script) {
+        return '';
+    }
+
+    const scriptUrl = new URL(script.src);
+    return scriptUrl.pathname.replace(/\/javascripts\/lang\.js$/, '');
+}
+
+function setProjectUrl(element, attribute, base) {
+    const value = element.getAttribute(attribute);
+    if (!value || !value.startsWith('/') || value.startsWith('//')) {
+        return;
+    }
+
+    if (base && value.startsWith(`${base}/`)) {
+        return;
+    }
+
+    element.setAttribute(attribute, `${base}${value}`);
+}
+
+function languageSelector() {
+    const base = getProjectBase();
+
+    for (const link of document.querySelectorAll('.language-select-link')) {
+        if (!(link instanceof HTMLAnchorElement)) {
+            continue;
+        }
+
+        const lang = link.hreflang;
+        const currentPath = window.location.pathname;
+        let relativePath = currentPath;
+        if (base && relativePath.startsWith(base)) {
+            relativePath = relativePath.slice(base.length);
+        }
+        relativePath = relativePath.replace(/^\/(?:fr|en)(?=\/|$)/, '');
+        if (!relativePath.startsWith('/')) {
+            relativePath = `/${relativePath}`;
+        }
+
+        link.href = `${window.location.origin}${base}${lang === 'fr' ? '/fr' : ''}${relativePath}`;
+    }
+
+    for (const element of document.querySelectorAll('a[href^="/"], img[src^="/"]')) {
+        const attribute = element instanceof HTMLAnchorElement ? 'href' : 'src';
+        setProjectUrl(element, attribute, base);
+    }
+}
+
+document$.subscribe(() => {
+    languageSelector();
+});
+
 // function language_selector() {
 //     const regex = new RegExp(`${window.location.host}(/fr|/de|/es|/it|/pt-BR|/ru|/id|/viet)*`);
 //     const onlyCurrentLangRegex = /\/(en|fr|de|es|it|pt-BR|ru|id|viet)\//;
