@@ -200,6 +200,7 @@ Note: visual novels on consoles do not have any NSFW content.
 - [Japanese Movie Subtitles](https://github.com/eurusdagr/Japanese-Movies-Subtitles)  
 - **[Whisper AI subtitle generator hugging face space](https://huggingface.co/spaces/Nick088/Fast-Subtitle-Maker)   
 - **[Fully Automatic Retiming of Subtitles](https://youtu.be/x0h3ooBHrpk)**  
+- [VidFoil AI](https://vidfoil.app/) - Web app that uses AI vision and speech recognition to extract burned-in (hardcoded) Japanese subtitles or generate timed SRT files from local videos and YouTube/Bilibili links for sentence mining with asbplayer (free starter tier; short clip runs on the homepage without signing in).
 ### Condensed Audio
 - [Condensed Audio 1](https://drive.google.com/drive/folders/1fqsc--ybDjxLLdJeGIxmQ3s-o4f2TIz8)  
 - [Condensed Audio 2](https://www.mediafire.com/folder/ndeu7h9zjgf1l/MIA_Condensed_Audio)  
